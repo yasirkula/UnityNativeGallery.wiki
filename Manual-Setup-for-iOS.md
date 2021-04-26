@@ -10,4 +10,4 @@
 
 ![OtherLinkerFlags](https://github.com/yasirkula/UnityNativeGallery/blob/master/.github/screenshots/2.png)
 
-- lastly, remove *Photos.framework* and *PhotosUI.framework* from **Link Binary With Libraries** of *Unity-iPhone Target* in **Build Phases**, if exists
+- lastly, remove *Photos.framework* and *PhotosUI.framework* from **Link Binary With Libraries** of *Unity-iPhone Target* (and *UnityFramework Target* on Unity 2019.3 or newer) in **Build Phases**, if exists
