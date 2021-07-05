@@ -1,4 +1,4 @@
-- set the value of **ENABLED** to *false* in *NGPostProcessBuild.cs*
+- set the value of **Automated Setup** to *false* at *Project Settings/yasirkula/Native Gallery*
 - build your project
 - enter a **Photo Library Usage Description** in Xcode
 
